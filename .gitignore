@@ -1,26 +1,20 @@
-
-# Environment variables
+# API keys and secrets
 .env
 .env.*
+secrets.json
+config/secrets.*
 
-# Virtual environment
+# Python virtual environment
 venv/
 .venv/
+pycache/
 
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints/
 
-# IDE settings
+# IDE
 .vscode/
+.idea/
 
 # Logs
 *.log
-
-# OS files
-.DS_Store
-Thumbs.db
