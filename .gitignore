@@ -1,13 +1,17 @@
 # API keys and secrets
 .env
 .env.*
+!.env.example
 secrets.json
 config/secrets.*
 
 # Python virtual environment
 venv/
 .venv/
-pycache/
+
+# Python cache
+__pycache__/
+*.py[cod]
 
 # Jupyter
 .ipynb_checkpoints/
@@ -18,3 +22,4 @@ pycache/
 
 # Logs
 *.log
+
