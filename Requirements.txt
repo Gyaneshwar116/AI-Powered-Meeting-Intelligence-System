@@ -1,14 +1,14 @@
 # LLM and LangChain
-langchain
-langchain-core
-langchain-groq
-langchain-google-genai
-
-# Data validation and structured outputs
-pydantic
-
-# Environment variables
-python-dotenv
-
-# Frontend
-streamlit
+langchain>=1.7.0
+langchain-core>=1.9.5
+langchain-google-genai>=4.6.0
+langchain-groq>=0.2.0
+#----------------------------
+pydantic>=2.9.0 # Data validation and structured outputs
+python-dotenv>=1.0.1 # Environment variables
+pandas>=2.2.0
+pytest>=8.3.0
+streamlit>=1.40.0 # Frontend
+langchain-community
+pypdf
+openpyxl
