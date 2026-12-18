@@ -55,6 +55,8 @@ Meeting Transcripts (TXT / PDF / CSV / Excel) + Employee Directory (Optional)
                                 ▼
               app.py (Streamlit Dashboard & Downloads)
 
+```
+
 
 ## Project Structure
 
@@ -80,3 +82,15 @@ AI-Powered-Meeting-Intelligence-System/
         ├── priority_classification.py
         ├── intelligence_extraction.py
         └── report_generation.py
+```
+
+## Tech Stack
+Language: Python 
+
+Frontend: Streamlit
+
+LLM & Orchestration: LangChain (LCEL), langchain-google-genai (Gemini) & Groq
+
+Data Validation & Processing: Pydantic, Pandas
+
+File uploader: Document Loader using langchain and pandas
